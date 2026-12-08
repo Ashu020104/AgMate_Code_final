@@ -1,0 +1,11 @@
+name: AgMate
+title:
+username: khushigoda
+account: khushigoda
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 6374776
+appGuid:
+bundleId: 12911461
+url: https://khushigoda.shinyapps.io/AgMate/
+version: 1
